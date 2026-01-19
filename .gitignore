@@ -1,0 +1,63 @@
+# Build outputs
+**/bin/
+**/obj/
+**/out/
+**/publish/
+
+# Rider
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.sln.cache
+
+# NuGet
+packages/
+*.nupkg
+**/project.lock.json
+**/project.assets.json
+.nuget/
+
+# Test results
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Logs
+*.log
+
+# ASP.NET / app settings / secrets
+appsettings*.Development.json
+appsettings*.Local.json
+secrets.json
+.env
+.env.*
+
+# Docker
+docker-compose.override.yml
+**/.docker
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+ehthumbs.db
+Icon?
+
+# Rider / ReSharper caches and temporary files
+_ReSharper*/
+*.DotSettings.user
+.idea/
+
+# Misc
+*.db
+*.sqlite
+*.pid
+*.lock
